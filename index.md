@@ -13,7 +13,7 @@ layout: homepage
 </p>
 
 <ul style="margin: 10px 0 20px;">
-  <li>&#127891; <strong>Education &amp; Research:</strong> M.Sc. @ ETH Zurich &#124; B.Eng. @ Beihang University &#124; Former 2-year Research Assistant @ Peking University.</li>
+  <li>&#127891; <strong>Education &amp; Research:</strong> M.Sc. @ ETH Zurich, B.Eng. @ Beihang University, Former 2-year Research Assistant @ Peking University.</li>
   <li>&#128188; <strong>Industry Experience:</strong> Former Research Intern at Disney Research&#124;Studios and ByteDance.</li>
   <li>&#128196; <strong>Publications &amp; IP:</strong> 2 first-author papers (inc. SIGGRAPH Asia 2026) &amp; 1 patent as first inventor.</li>
   <li>&#129495; <strong>Beyond Code:</strong> Bouldering, jogging, digital painting, and traveling.</li>
