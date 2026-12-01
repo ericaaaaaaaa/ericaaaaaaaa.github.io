@@ -13,11 +13,15 @@ main:
   - title: "AnyPose2AnyPose: Cross-Identity and Arbitrary-Pose Character Retargeting"
     conference_short: Research Project
     image: ./assets/img/teaser_anypose2anypose.png
+    authors: "<strong>Wenqing Wang</strong>, Clara Fernandez, Abdelaziz Djelouah"
+    conference: "A pose-invariant 3D character retargeting framework designed to transfer arbitrary poses across distinct character identities without requiring canonical T-pose initialization. By leveraging fine-tuned DINOv2-LoRA semantic embeddings and a structured pose bank, it achieves robust cross-identity correspondence and silhouette-preserving deformation for stylized characters."
     # code: https://...
 
   - title: "GaussianNodes: Topology-Free Non-Rigid Deformation via Control-Node Anchored 3D Gaussians"
     conference_short: Research Project
     image: ./assets/img/teaser_gaussian_node.png
+    authors: "<strong>Wenqing Wang</strong>, Clara Fernandez, Abdelaziz Djelouah"
+    conference: "A topology-free non-rigid deformation representation that decouples 3D Gaussian Splatting from rigid mesh skinning constraints. By anchoring local Gaussians to sparse, artist-controllable control nodes, the system enables expressive secondary motion, smooth temporal tracking, and intuitive silhouette editing for animated 3D assets."
     # code: https://...
 
   - title: "A Comprehensive Benchmark for COVID-19 Predictive Modeling Using Electronic Health Records in Intensive Care: Choosing the Best Model for COVID-19 Prognosis"
