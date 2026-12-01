@@ -1,4 +1,4 @@
-<h2 id="publications" class="publications-heading">Publications</h2>
+<h2 id="publications" class="publications-heading">Publications & Projects</h2>
 
 <div class="publications">
 <ol class="bibliography">

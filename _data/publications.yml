@@ -1,21 +1,30 @@
 main:
 
-  - title: Continual Learning for Abdominal Multi-Organ and Tumor Segmentation
-    authors: Yixiao Zhang, Xinyi Li, Huimiao Chen, Alan Yuille, <strong>Yaoyao Liu*</strong>, Zongwei Zhou* (*Corresponding authors)
-    conference_short: MICCAI
-    conference: International Conference on Medical Image Computing and Computer-Assisted Intervention <strong>(MICCAI)</strong>, 2023.
-    pdf: https://arxiv.org/pdf/2306.00988.pdf
-    code: https://github.com/MrGiovanni/ContinualLearning
-    bibtex: https://bib.yliu.me/MICCAI23.txt
-    image: ./assets/img/teaser_example_2.webp
-    notes: Early Accept
+  - title: "Designing Animatable Stylized Characters with Multi-Layer 3D Gaussians"
+    authors: "<strong>Wenqing Wang</strong>, Clara Fernandez, Yang Zhang, Abdelaziz Djelouah"
+    conference_short: SIGGRAPH Asia
+    conference: "ACM SIGGRAPH Asia 2026 (Technical Papers)"
+    image: ./assets/img/teaser_sa26.png
+    pdf: https://studios.disneyresearch.com/app/uploads/2026/11/Designing-Animatable-Stylized-Characters-with-Multi-Layer-3D-Gaussians-Paper.pdf
+    page: https://studios.disneyresearch.com/2026/11/16/designing-animatable-stylized-characters-with-multi-layer-3d-gaussians/
+    video: https://www.youtube.com/watch?v=dSgcz4myuUI
+    # code: https://...
 
-  - title: "Mnemonics Training: Multi-Class Incremental Learning without Forgetting"
-    authors: <strong>Yaoyao Liu</strong>, Yuting Su, An-An Liu, Bernt Schiele, Qianru Sun
-    conference_short: CVPR
-    conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2020.
-    pdf: https://arxiv.org/pdf/2002.10211.pdf
-    code: https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training
-    page: https://class-il.mpi-inf.mpg.de/mnemonics/
-    notes: Oral Presentation
-    image: ./assets/img/teaser_example.webp
+  - title: "AnyPose2AnyPose: Cross-Identity and Arbitrary-Pose Character Retargeting"
+    conference_short: Research Project
+    image: ./assets/img/teaser_anypose2anypose.png
+    # code: https://...
+
+  - title: "GaussianNodes: Topology-Free Non-Rigid Deformation via Control-Node Anchored 3D Gaussians"
+    conference_short: Research Project
+    image: ./assets/img/teaser_gaussian_node.png
+    # code: https://...
+
+  - title: "A Comprehensive Benchmark for COVID-19 Predictive Modeling Using Electronic Health Records in Intensive Care: Choosing the Best Model for COVID-19 Prognosis"
+    authors: "Junyi Gao*, Yinghao Zhu*, <strong>Wenqing Wang*</strong>, Zixiang Wang, Guiying Dong, Wen Tang, Hao Wang, Yasha Wang, Ewen M. Harrison, and Liantao Ma (*Equal Contribution)"
+    conference_short: Patterns
+    conference: "Patterns (Cell Press), 2022"
+    notes: "Co-first Author"
+    image: ./assets/img/teaser_benchmark.png
+    pdf: https://www.cell.com/patterns/pdf/S2666-3899(24)00050-3.pdf
+    code: https://github.com/yhzhu99/covid-ehr-benchmarks
